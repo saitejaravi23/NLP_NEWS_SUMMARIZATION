@@ -1,0 +1,299 @@
+{
+  "domain": "finance",
+  "total_input": 96,
+  "after_filter": 30,
+  "after_dedup": 30,
+  "total_trends": 5,
+  "trends": [
+    {
+      "trend_id": 1,
+      "cluster_id": 2,
+      "trend_title": "Marketing Executive",
+      "summary": "Entry-level role supporting marketing campaigns, social media, content, and market research activities.. Execute marketing campaigns across channels Manage social media profiles and content calendar Assist in market research and competitor analysis Coordinate with creative and content teams Track campaign performance metrics Social Media Marketing Content Writing Basic SEO MS Office Communication Market Research Canva Google Ads Facebook Ads Manager Mailchimp HubSpot Google Analytics Clear path to Marketing Manager, Digital Marketing Manager, or Brand Manager within 2-3 years.",
+      "articles_count": 10,
+      "source_count": 1,
+      "sources": [
+        "careerpath_dataset"
+      ],
+      "signal_score": 10,
+      "articles": [
+        {
+          "id": "MM001",
+          "title": "Marketing Executive",
+          "description": "Entry-level role supporting marketing campaigns, social media, content, and market research activities.",
+          "content": "Execute marketing campaigns across channels Manage social media profiles and content calendar Assist in market research and competitor analysis Coordinate with creative and content teams Track campaign performance metrics Social Media Marketing Content Writing Basic SEO MS Office Communication Market Research Canva Google Ads Facebook Ads Manager Mailchimp HubSpot Google Analytics Clear path to Marketing Manager, Digital Marketing Manager, or Brand Manager within 2-3 years.",
+          "domain": "Marketing Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "MM002",
+          "title": "Marketing Manager",
+          "description": "Leads marketing strategy and execution across channels — digital, offline, and brand — to drive awareness and revenue growth.",
+          "content": "Develop and execute integrated marketing plans Manage marketing budget and ROI Lead a team of marketing executives Oversee brand communication and positioning Analyze campaign performance and optimize Campaign Management Digital Marketing Brand Strategy Budget Management Team Leadership Data Analysis HubSpot Google Analytics Salesforce SEMrush Tableau Mailchimp Broad demand across all industries. Career path to Senior Marketing Manager, VP Marketing, or CMO.",
+          "domain": "Marketing Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "MM003",
+          "title": "Digital Marketing Manager",
+          "description": "Leads all digital marketing initiatives including SEO, paid ads, email marketing, content, and social media to drive online growth.",
+          "content": "Plan and execute digital campaigns (SEO, SEM, social, email) Manage digital marketing budget and agency partners Analyze web traffic, conversions, and user behavior Oversee content strategy and SEO Drive lead generation and customer acquisition SEO / SEM Paid Advertising (Google, Meta) Email Marketing Content Strategy Web Analytics Marketing Automation Google Ads Meta Ads Manager SEMrush HubSpot Google Analytics Mailchimp Digital-first economy means enormous demand. Path to Growth Lead, VP Marketing, or CMO.",
+          "domain": "Marketing Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "MM004",
+          "title": "Brand Manager",
+          "description": "Manages brand identity, positioning, and equity across all touchpoints to build a consistent and compelling brand in the market.",
+          "content": "Develop and execute brand strategy Manage brand guidelines and visual identity Coordinate with agencies for brand campaigns Conduct brand health tracking and consumer research Manage product launches and brand extensions Brand Strategy Consumer Insights Creative Briefing Market Research Campaign Management Communication Canva Adobe Creative Suite Nielsen/IRI Tools Excel Google Analytics High demand in FMCG, BFSI, and e-commerce. Growth path to Senior Brand Manager or VP Brand.",
+          "domain": "Marketing Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "MM005",
+          "title": "Content Marketing Manager",
+          "description": "Develops and executes a content strategy that drives brand awareness, engagement, and inbound lead generation across digital channels.",
+          "content": "Develop and own the content strategy Manage content calendar across blogs, social, video, email Oversee a team of writers and content creators Optimize content for SEO Measure content performance and ROI Content Strategy SEO Writing Editorial Planning Social Media Analytics Team Management WordPress SEMrush HubSpot Ahrefs Google Analytics Canva Content-led growth is a dominant strategy. Path to Head of Content, VP Marketing.",
+          "domain": "Marketing Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        }
+      ]
+    },
+    {
+      "trend_id": 2,
+      "cluster_id": 3,
+      "trend_title": "Finance Executive / Accounts Executive",
+      "summary": "Entry-level finance role handling bookkeeping, accounts payable/receivable, reconciliation, and basic financial reporting.. Maintain books of accounts Process invoices and payments Bank reconciliation and ledger management Assist in preparation of financial statements Ensure GST and TDS compliance Bookkeeping Tally / ERP MS Excel GST Knowledge TDS Basics Attention to Detail Tally ERP Excel SAP FI Zoho Books QuickBooks Foundation for moving into financial analysis, cost accounting, or audit tracks.",
+      "articles_count": 8,
+      "source_count": 1,
+      "sources": [
+        "careerpath_dataset"
+      ],
+      "signal_score": 9,
+      "articles": [
+        {
+          "id": "FM001",
+          "title": "Finance Executive / Accounts Executive",
+          "description": "Entry-level finance role handling bookkeeping, accounts payable/receivable, reconciliation, and basic financial reporting.",
+          "content": "Maintain books of accounts Process invoices and payments Bank reconciliation and ledger management Assist in preparation of financial statements Ensure GST and TDS compliance Bookkeeping Tally / ERP MS Excel GST Knowledge TDS Basics Attention to Detail Tally ERP Excel SAP FI Zoho Books QuickBooks Foundation for moving into financial analysis, cost accounting, or audit tracks.",
+          "domain": "Finance Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "FM002",
+          "title": "Financial Analyst",
+          "description": "Analyzes financial data, builds models, and provides insights to support business decision-making, planning, and investment analysis.",
+          "content": "Build and maintain financial models Analyze financial statements and business performance Support budgeting and forecasting processes Prepare management reports and dashboards Assist in investment analysis and valuations Financial Modeling Excel / Advanced Excel Financial Statement Analysis Budgeting & Forecasting Valuation Techniques Data Analysis Excel Power BI SAP Tableau Bloomberg Python (basic) Excellent path into investment banking, corporate finance, FP&A, or CFO track.",
+          "domain": "Finance Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "FM006",
+          "title": "Chief Financial Officer (CFO)",
+          "description": "The top financial executive, responsible for financial strategy, risk management, capital allocation, and representing the company to investors.",
+          "content": "Own company-wide financial strategy Manage fundraising, IPO, and investor relations Oversee all finance, accounting, tax, and treasury functions Represent company to board, auditors, and regulators Drive M&A strategy and execution Financial Strategy Capital Markets M&A Board Communication Regulatory Compliance Organizational Leadership SAP Oracle Financials Bloomberg Tableau PowerPoint Top of finance career. CFOs often transition to CEO or board positions.",
+          "domain": "Finance Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.2857142857142857
+        },
+        {
+          "id": "SCM001",
+          "title": "Supply Chain Executive",
+          "description": "Entry-level supply chain role supporting procurement, logistics coordination, inventory tracking, and vendor communication.",
+          "content": "Coordinate with vendors and suppliers Track inventory and stock levels Support procurement activities and purchase orders Assist in logistics planning and dispatch Maintain supply chain records and MIS Basic Supply Chain Knowledge Communication Excel Inventory Management ERP Basics Attention to Detail Excel SAP MM (basic) Tally Google Sheets Entry point into procurement, logistics, demand planning, or SCM analytics tracks.",
+          "domain": "Supply Chain Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "ADM005",
+          "title": "Security Manager",
+          "description": "Direct an organization's security functions, including physical security, safety of employees and facilities, and security policy enforcement.",
+          "content": "Develop and implement physical security policies and procedures Manage security personnel and third-party security vendors Conduct risk assessments and security audits Oversee CCTV, access control, and incident management systems Ensure compliance with safety and security regulations Critical Thinking Judgment and Decision Making Active Listening Reading Comprehension Monitoring Complex Problem Solving CCTV Systems Access Control Software Incident Management Tools MS Office ERP Security Modules Growing demand in IT campuses, manufacturing, retail chains, and banking. Path to Head of Security.",
+          "domain": "Operations Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        }
+      ]
+    },
+    {
+      "trend_id": 3,
+      "cluster_id": 0,
+      "trend_title": "Associate Product Manager",
+      "summary": "Entry-level product role focused on supporting senior PMs in research, documentation, and feature scoping for digital products.. Assist in defining product requirements and user stories Conduct market and user research Coordinate with engineering and design teams Track and report on feature development progress Analyze product metrics and prepare reports Product Thinking Communication Basic Data Analysis User Research Documentation Agile Basics JIRA Confluence Figma Google Analytics Notion Miro APMs typically graduate to full PM roles within 2 years.",
+      "articles_count": 7,
+      "source_count": 1,
+      "sources": [
+        "careerpath_dataset"
+      ],
+      "signal_score": 8,
+      "articles": [
+        {
+          "id": "PM001",
+          "title": "Associate Product Manager",
+          "description": "Entry-level product role focused on supporting senior PMs in research, documentation, and feature scoping for digital products.",
+          "content": "Assist in defining product requirements and user stories Conduct market and user research Coordinate with engineering and design teams Track and report on feature development progress Analyze product metrics and prepare reports Product Thinking Communication Basic Data Analysis User Research Documentation Agile Basics JIRA Confluence Figma Google Analytics Notion Miro APMs typically graduate to full PM roles within 2 years. Strong demand from startups and product-led companies.",
+          "domain": "Product Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "PM002",
+          "title": "Product Manager",
+          "description": "Define product vision, prioritize features, and coordinate cross-functional teams to build and deliver successful digital products.",
+          "content": "Define product roadmap and strategy Gather and analyze user requirements Collaborate with engineering, design, and marketing teams Prioritize features based on business impact Track product performance and iterate Product Thinking Communication Data Analysis Problem Solving Agile Methodologies Stakeholder Management JIRA Confluence Figma Google Analytics Excel Amplitude Product management roles are expanding rapidly as companies focus on building user-centric products.",
+          "domain": "Product Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "PM003",
+          "title": "Senior Product Manager",
+          "description": "Lead product strategy for complex product lines, mentor junior PMs, and drive cross-org alignment on multi-quarter roadmaps.",
+          "content": "Own end-to-end product lifecycle for key product areas Define OKRs and success metrics Influence executive stakeholders Mentor APMs and PMs Drive go-to-market strategy with marketing and sales Strategic Thinking Leadership Advanced Data Analysis Stakeholder Management Go-to-Market Strategy Roadmapping JIRA Confluence Mixpanel Amplitude Figma SQL Tableau Pathway to Group PM, Director of Product, or VP of Product. Senior PMs are among the most sought-after roles in tech.",
+          "domain": "Product Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "PM005",
+          "title": "Director of Product Management",
+          "description": "Lead the entire product function for a business unit, setting product culture, strategy, and building high-performing PM teams.",
+          "content": "Define product vision and multi-year strategy Build and scale PM organization Partner with CTO, CEO, and CMO on company direction Manage Group PMs and set performance standards Drive product-market fit and revenue growth Executive Leadership Strategic Vision P&L Understanding Organizational Design Market Analysis Investor Communication Tableau SQL PowerPoint Confluence JIRA Salesforce Pathway to VP of Product, Chief Product Officer (CPO), or founding a startup.",
+          "domain": "Product Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "PM006",
+          "title": "VP of Product",
+          "description": "Executive responsible for all product lines, representing product at the board level and aligning product investments with company strategy.",
+          "content": "Set company-wide product strategy Represent product to board and investors Manage Directors and Group PMs Define product culture and hiring bar Drive revenue and growth through product C-Suite Communication P&L Ownership M&A Due Diligence Organizational Leadership Market Expansion Strategy Board Presentations Tableau Salesforce PowerPoint SQL Confluence Pathway to CPO or CEO. VPs of Product are highly compensated and frequently sought by funded startups.",
+          "domain": "Product Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        }
+      ]
+    },
+    {
+      "trend_id": 4,
+      "cluster_id": 1,
+      "trend_title": "Management Trainee",
+      "summary": "Rotational entry-level management program that exposes graduates to multiple business functions before placement into a core management role.. Rotate across business functions (finance, ops, marketing, HR) Work on live business projects Present findings to senior management Learn business operations and culture Assist in analysis and reporting Business Acumen Communication Analytical Thinking Adaptability Leadership Potential MS Office Excel PowerPoint Google Workspace ERP Basics Gateway to fast-track management careers in large corporates like Unilever, HUL, Tata, ITC.",
+      "articles_count": 3,
+      "source_count": 1,
+      "sources": [
+        "careerpath_dataset"
+      ],
+      "signal_score": 4,
+      "articles": [
+        {
+          "id": "SM001",
+          "title": "Management Trainee",
+          "description": "Rotational entry-level management program that exposes graduates to multiple business functions before placement into a core management role.",
+          "content": "Rotate across business functions (finance, ops, marketing, HR) Work on live business projects Present findings to senior management Learn business operations and culture Assist in analysis and reporting Business Acumen Communication Analytical Thinking Adaptability Leadership Potential MS Office Excel PowerPoint Google Workspace ERP Basics Gateway to fast-track management careers in large corporates like Unilever, HUL, Tata, ITC.",
+          "domain": "General & Strategy Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "SM003",
+          "title": "Strategy Manager",
+          "description": "Develops and drives strategic initiatives, market analysis, and business planning to position the company for sustainable competitive advantage.",
+          "content": "Lead strategic planning and execution Conduct competitive and market landscape analysis Support CEO/leadership on strategic decisions Build business cases for new initiatives Track strategy execution and KPIs Strategic Thinking Business Case Development Market Analysis Executive Communication Financial Modeling Problem Solving PowerPoint Excel Tableau Bloomberg IBIS World PitchBook High-prestige role. Path to Director Strategy, VP Strategy, or CSO.",
+          "domain": "General & Strategy Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "SM006",
+          "title": "General Manager (GM)",
+          "description": "Responsible for the overall management of a business unit, division, or P&L segment, integrating strategy, operations, and people leadership.",
+          "content": "Own P&L for the business unit Set business goals and strategy Manage cross-functional teams (sales, ops, finance, marketing) Drive growth and profitability Report to CEO / Business Head P&L Management Cross-Functional Leadership Business Strategy Team Building Customer & Market Orientation Financial Acumen SAP / ERP Tableau Salesforce Excel PowerPoint GMs often transition into CEO, MD, or Business Head roles.",
+          "domain": "General & Strategy Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        }
+      ]
+    },
+    {
+      "trend_id": 5,
+      "cluster_id": 4,
+      "trend_title": "Sales Manager",
+      "summary": "Leads a team of sales executives, sets targets, coaches performance, and drives revenue growth across a region or product line.. Manage and coach a team of sales executives Set and monitor sales targets (monthly, quarterly, annual) Drive new business acquisition and client retention Develop sales strategies and go-to-market plans Report on pipeline health and revenue forecasts Team Management Sales Forecasting CRM Management Negotiation Coaching & Mentoring Business Development Salesforce HubSpot Zoho CRM Excel LinkedIn Sales Navigator Tableau High demand across all industries.",
+      "articles_count": 2,
+      "source_count": 1,
+      "sources": [
+        "careerpath_dataset"
+      ],
+      "signal_score": 3,
+      "articles": [
+        {
+          "id": "SL002",
+          "title": "Sales Manager",
+          "description": "Leads a team of sales executives, sets targets, coaches performance, and drives revenue growth across a region or product line.",
+          "content": "Manage and coach a team of sales executives Set and monitor sales targets (monthly, quarterly, annual) Drive new business acquisition and client retention Develop sales strategies and go-to-market plans Report on pipeline health and revenue forecasts Team Management Sales Forecasting CRM Management Negotiation Coaching & Mentoring Business Development Salesforce HubSpot Zoho CRM Excel LinkedIn Sales Navigator Tableau High demand across all industries. Path to Regional Sales Manager, VP Sales, and CSO.",
+          "domain": "Sales Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        },
+        {
+          "id": "SL004",
+          "title": "National Sales Manager (NSM)",
+          "description": "Heads the sales function across the entire country, managing a large distributed sales force and owning national revenue targets.",
+          "content": "Own national revenue and growth targets Manage Regional Sales Managers Define national go-to-market strategy Build and manage key account relationships Develop channel partner and distribution network National Sales Strategy P&L Management Channel Development Key Account Management Executive Leadership Sales Analytics Salesforce Power BI Tableau Excel SAP SD Path to VP Sales or Chief Sales Officer in large organizations.",
+          "domain": "Sales Management",
+          "source": "careerpath_dataset",
+          "url": "",
+          "published": "2026-03",
+          "relevance_score": 0.14285714285714285
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "20260414_090920",
+  "adapter_dir": "/kaggle/working/project/ml-lab/artifacts/gemma-staged/stage_500",
+  "base_model_id": "google/gemma-2-2b",
+  "eval_samples": 200,
+  "rouge": {
+    "rouge1": 0.3388267624692374,
+    "rouge2": 0.15294871295495266,
+    "rougeL": 0.23348064294499338,
+    "rougeLsum": 0.31101283041212535
+  }
+}

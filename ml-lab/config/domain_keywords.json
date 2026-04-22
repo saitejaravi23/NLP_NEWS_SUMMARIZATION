@@ -1,0 +1,8 @@
+{
+  "ai": ["ai", "artificial intelligence", "machine learning", "llm", "gpt", "inference", "agent"],
+  "finance": ["stock", "market", "fed", "earnings", "bank", "ipo", "inflation"],
+  "healthcare": ["fda", "clinical", "trial", "hospital", "drug", "biotech"],
+  "climate": ["climate", "carbon", "renewable", "sustainability", "energy", "emissions"],
+  "crypto": ["crypto", "bitcoin", "ethereum", "blockchain", "token", "exchange"],
+  "cybersecurity": ["breach", "ransomware", "vulnerability", "security", "malware", "threat"]
+}
